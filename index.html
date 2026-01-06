@@ -266,7 +266,7 @@
       <div class="wrap">
         <div class="fix-10-12 toCenter">
           <h1 class="ae-1">Personal Projects</h1>
-          <p class="ae-2"><span class="opacity-8">Powered by caffeine, curiosity, and a dash of ETH</span></p>
+          <p class="ae-2"><span class="opacity-8">Driven by curiosity and a strong focus on maintainable, high-quality deliverables</span></p>
         </div>
         <div class="fix-12-12">  
           <ul class="grid grid-74 later equal margin-top-5 centered-projects">
@@ -277,9 +277,11 @@
                 </div>
                 <div class="name-74 equalElement table wide">
                   <div class="cell left top">
-                    <h3 class="project-title">RL-Enabled Humanoid Locomotion Pipeline</h3>
-                    <p class="project-description tiny opacity-6 cropBottom">Developed a modular ROS 2 pipeline for deploying Reinforcement Learning policies on the PNDbotics humanoid robot (Adam) to achieve robust standing and walking behaviors. The system integrates a MuJoCo-based simulation environment, real robot interfaces, and a RL control package, enabling seamless testing and deployment of learned policies.
-                      I trained Adversarial Motion Priors RL policies using human motion data and applied domain randomization to mitigate the sim-to-real gap. I also implemented a buffer-based estimator-free approach to reduce reliance on explicit state estimation. The pipeline supports both simulation and real-world testing, with a custom GUI and joystick interface for intuitive control.</p>
+                    <h3 class="project-title">Meta Learning Model Predictive Control</h3>
+                    <p class="project-description tiny opacity-6 cropBottom">I developed meta-learning algorithms for data-driven Model Predictive Control (MPC), with a focus on robust adaptation under model degradation and changing environmental conditions. The approach combines Learning MPC with differentiable optimization to exploit local sensitivities of the optimal control solution with respect to system parameters. By differentiating through the MPC optimization problem, I enabled gradient-based updates of value-function components, allowing lightweight offline value-function adaptation.
+
+I demonstrated the effectiveness of the proposed algorithms through extensive simulation studies in Python, using CVXPY for modeling, CVXPYLayers for differentiable optimization, and JAX for automatic differentiation.
+ This work is currently being finalized and will be published.</p>
                     <div class="project-link-btn">
                       <span>View Project →</span>
                     </div>
@@ -294,8 +296,12 @@
                 </div>
                 <div class="name-74 equalElement table wide">
                   <div class="cell left top">
-                    <h3 class="project-title">Autonomous Robotic Hand</h3>
-                    <p class="project-description tiny opacity-6 cropBottom">Designed and built a tendon-actuated robotic hand with 17 degrees of freedom, integrating MEMS-based tactile sensors and a real-time haptic feedback system to enhance teleoperation and autonomous manipulation. Using a Rokoko motion capture glove and ROS 2, I implemented imitation learning techniques for dexterous object handling. The hand was fully 3D-printed, equipped with ESP32-based feedback, and optimized for real-time sensor communication. This system successfully performed simple grasping and in-hand manipulation tasks, demonstrating its potential for applications in human-robot interaction, healthcare, and hazardous environments.</p>
+                    <h3 class="project-title">Federated Learning for Financial Forecasting</h3>
+                    <p class="project-description tiny opacity-6 cropBottom"> Implemented federated learning algorithms for financial time-series forecasting, focusing on privacy-preserving collaboration under data heterogeneity and client variability. The framework applies Federated Averaging to train shared LSTM classifiers for binary volatility prediction without sharing raw data.
+
+Performance was systematically evaluated against centralized and single-agent baselines under IID and non-IID data, client heterogeneity, differential privacy, and personalization scenarios. Extensive simulations showed that federated learning approaches centralized performance while significantly outperforming isolated local models.
+
+The framework was implemented in Python using PyTorch and the Flower federated learning framework. This work has been accepted for publication at Computing Conference, London, July 20260
                     <div class="project-link-btn">
                       <span>View Project →</span>
                     </div>
@@ -310,7 +316,7 @@
                 </div>
                 <div class="name-74 equalElement table wide">
                   <div class="cell left top">
-                    <h3 class="project-title">3-DOF Planar Robotic Arm Control</h3>
+                    <h3 class="project-title">SysId and Control Quanser Qube 2</h3>
                     <p class="project-description tiny opacity-6 cropBottom">Developed a ROS 2-based control pipeline for a simulated 3-DOF planar robotic arm to track a moving target in real-time. The project involved using Jacobian pseudo-inverse and a PD controller for precise end-effector tracking.
 
 I extended the solution to handle aliasing effects from low-frequency target updates, and designed a constrained controller using Sequential Quadratic Programming to enforce joint limits and obstacle avoidance. The entire system was modeled in OneShape, visualized with RViz, and structured into modular ROS 2 nodes for master control, simulation, state estimation, and velocity command generation.</p>
@@ -421,18 +427,18 @@ I extended the solution to handle aliasing effects from low-frequency target upd
               <li class="col-12-12 ae-3">
                 <div class="fix-3-12 equalElement">
                   <h6 class="uppercase opacity-4 margin-top-3 margin-bottom-2">My Resume</h6>
-                  <p class="tiny"><a class="opacity-8" href="https://drive.google.com/file/d/1ksFnJBilIKCGavkfVBwxXd2OJySkJ9Nv/view?usp=sharing">View my CV</a></p>
+                  <p class="tiny"><a class="opacity-8" href="https://drive.google.com/file/d/1RL_1v8_tQ9mV1aaJ7OF3GdXRWyQh09K-/view?usp=drive_link">View my CV</a></p>
                 </div>
                 <div class="fix-3-12 equalElement">
                   <h6 class="uppercase opacity-4 margin-top-3 margin-bottom-2">Linkedin Profile</h6>
-                  <p class="tiny"><a class="opacity-8" href="https://www.linkedin.com/in/matteo-zucchelli/">Connect on Linkedin</a></p>
+                  <p class="tiny"><a class="opacity-8" href="https://www.linkedin.com/in/alberto-de-luca-b77071285/">Connect on Linkedin</a></p>
                 </div>
                 <div class="fix-3-12 equalElement">
                   <h6 class="uppercase opacity-4 margin-top-3 margin-bottom-2">Say Hello</h6>
-                  <p class="tiny"><a class="opacity-8" href="mailto:matteozucchelli8@gmail.com">matteozucchelli8@gmail.com</a></p>
+                  <p class="tiny"><a class="opacity-8" href="mailto:adeluc@ethz.ch">adeluc@ethz.ch</a></p>
                 </div>
                 <div class="fix-3-12 equalElement">
-                  <h6 class="uppercase opacity-4 margin-top-3 margin-bottom-2">Based in</h6>
+                  <h6 class="uppercase opacity-4 margin-top-3 margin-bottom-2">Based in</h6>  
                   <p class="tiny"><a class="opacity-8" href="https://www.google.com/maps/@47.3666700,8.5500000,13z">Zurich, Switzerland</a></p>
                 </div>
               </li>
@@ -451,9 +457,7 @@ I extended the solution to handle aliasing effects from low-frequency target upd
   <div class="sections">
     <div class="center">
       <ul class="menu crop">
-        <li><a href="https://www.linkedin.com/in/matteo-zucchelli/" target="_blank"><svg><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#linkedin"></use></svg></a></li>
-        <li><a href="https://www.youtube.com/@MatteoZucchelli" target="_blank"><svg><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#youtube"></use></svg></a></li>
-        <li><a href="http://instagram.com/matteozucchelli_" target="_blank"><svg><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#instagram"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/alberto-de-luca-b77071285/" target="_blank"><svg><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#linkedin"></use></svg></a></li>
       </ul>
     </div>
   </div>
