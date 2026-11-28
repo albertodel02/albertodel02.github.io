@@ -16,7 +16,7 @@ My research interests lie in optimal control, machine learning, differentiable o
 
 ### Experience
 
-- **Research Intern**, ABB, Germany, from March 2026: simulation and stability analysis of converter-based power grids in Julia, and differentiable optimization-based controller tuning to enhance grid passivity.
+- **Research Intern**, ABB, Mannheim, Germany, 2026.
 - **Industrial Intern**, Ortoverde, 2021.
 
 ### News and Updates
