@@ -2,7 +2,7 @@
 layout: page
 ---
 
-I am a final-year MSc student in Robotics, Systems and Control at [ETH Zurich](https://ethz.ch), currently a visiting student at [Tsinghua University](https://www.tsinghua.edu.cn) in Beijing, where I am conducting my master's thesis research. I hold a BSc in Automation Engineering from Politecnico di Milano. Further details are available in my [CV](https://albertodel02.github.io/files/Alberto_De_Luca_CV.pdf).
+I am a final-year MSc student in Robotics, Systems and Control at [ETH Zurich](https://ethz.ch), currently a visiting student at [Tsinghua University](https://www.tsinghua.edu.cn) in Beijing, where I am conducting my master's thesis research in policy gradient adaptive control methods for grid forming converters. I hold a BSc in Automation Engineering from Politecnico di Milano. Further details are available in my [CV](https://albertodel02.github.io/files/Alberto_De_Luca_CV.pdf).
 
 ### Research Interests
 
