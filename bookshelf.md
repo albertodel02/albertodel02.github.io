@@ -4,7 +4,7 @@ permalink: /bookshelf/index.html
 title: Bookshelf
 ---
 
-I am a passionate reader in my free time, with interests spanning thrillers, fantasy, science fiction and essays. Below you can find some of the books I really liked.
+I am a passionate reader in my free time, with interests spanning thrillers, fantasy, science fiction and essays. Below you can find a selection of books I really liked.
 
 ### Thrillers
 
