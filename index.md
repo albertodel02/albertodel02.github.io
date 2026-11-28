@@ -10,7 +10,7 @@ My research interests lie in optimal control, machine learning, differentiable o
 
 ### Education
 
-- Visiting student, Tsinghua University, 2026
+- Visiting student, Tsinghua University, 2026 – present
 - M.Sc. in Robotics, Systems and Control, ETH Zurich, 2024 – present
 - B.Sc. in Automation Engineering, Politecnico di Milano, 2021-2024
 
