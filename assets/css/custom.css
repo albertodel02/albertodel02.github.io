@@ -1,0 +1,6 @@
+/* Site-specific overrides of the theme stylesheet (main.css) */
+
+/* Parchment page background instead of white */
+html {
+  background-color: #f4ecd8;
+}
