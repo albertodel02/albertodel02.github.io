@@ -22,3 +22,8 @@ I am a passionate reader in my free time, with interests spanning thrillers, fan
 ### Science Fiction
 
 - *The Hunger Games* (complete series), S. Collins
+
+### Fiction
+
+- *L'uomo che credeva di non avere più tempo*, G. Musso
+- *La solitudine dei numeri primi*, P. Giordano
