@@ -4,3 +4,25 @@
 html {
   background-color: #f4ecd8;
 }
+
+/* Bookshelf genre filter: buttons styled like the top navigation */
+#genre-filter {
+  margin: 1.5em 0;
+}
+#genre-filter button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-right: 25px;
+  cursor: pointer;
+  font-family: 'PT Sans Narrow', sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: #222;
+}
+#genre-filter button:hover {
+  color: #0d6bab;
+}
+#genre-filter button.active {
+  text-decoration: overline;
+}
