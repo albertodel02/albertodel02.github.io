@@ -11,3 +11,14 @@ I am a passionate reader in my free time, with interests spanning thrillers, fan
 - *A Time to Kill*, J. Grisham
 - *The Client*, J. Grisham
 - *Sycamore Row*, J. Grisham
+- *The Sleeping Doll*, J. Deaver
+- *Roadside Crosses*, J. Deaver
+
+### Fantasy
+
+- *Harry Potter* (complete series), J. K. Rowling
+- *The Dwarves* (complete series), M. Heitz
+
+### Science Fiction
+
+- *The Hunger Games* (complete series), S. Collins
