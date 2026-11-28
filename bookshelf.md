@@ -30,4 +30,8 @@ I am a passionate reader in my free time, with interests spanning thrillers, fan
 - *L'uomo che credeva di non avere più tempo*, G. Musso
 - *La solitudine dei numeri primi*, P. Giordano
 
+### Essays
+
+- *Antifragile*, N. N. Taleb
+
 <script src="/assets/js/bookshelf.js"></script>
