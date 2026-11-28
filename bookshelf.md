@@ -33,5 +33,6 @@ I am a passionate reader in my free time, with interests spanning thrillers, fan
 ### Essays
 
 - *Antifragile*, N. N. Taleb
+- *The Art of Negotiation*, M. Wheeler
 
 <script src="/assets/js/bookshelf.js"></script>
