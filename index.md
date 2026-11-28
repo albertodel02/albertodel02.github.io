@@ -17,11 +17,9 @@ My research interests lie in optimal control, machine learning, differentiable o
 ### Experience
 
 - **Research Intern**, ABB, Germany, from March 2026: simulation and stability analysis of converter-based power grids in Julia, and differentiable optimization-based controller tuning to enhance grid passivity.
-- **Control Engineer**, SAPIENS Robotic Hand Prosthesis, Politecnico di Milano, 2023 – 2024.
 - **Industrial Intern**, Ortoverde, 2021.
 
 ### News and Updates
 
-- **Fall 2026:** I started my master's thesis on policy gradient adaptive control for grid-forming converters as a visiting student at Tsinghua University.
-- **2026:** Our paper [Federated Learning for Financial Forecasting](https://arxiv.org/abs/2509.16393) is accepted at the Computing Conference, London, July 2026.
-- **March 2026:** I joined ABB as a research intern.
+- **October 2026:** I started my master's thesis at Tsinghua University.
+- **March 2026:** I started my internship at ABB.
