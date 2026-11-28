@@ -2,17 +2,17 @@
 layout: page
 ---
 
-I am a second-year MSc student in Robotics, Systems and Control at [ETH Zurich](https://ethz.ch), currently a visiting student at [Tsinghua University](https://www.tsinghua.edu.cn) in Beijing, where I am writing my master's thesis. I hold a BSc in Automation Engineering from Politecnico di Milano. Further details are available in my [CV](https://albertodel02.github.io/files/Alberto_De_Luca_CV.pdf).
+I am a final-year MSc student in Robotics, Systems and Control at [ETH Zurich](https://ethz.ch), currently a visiting student at [Tsinghua University](https://www.tsinghua.edu.cn) in Beijing, where I am conducting my master's thesis research. I hold a BSc in Automation Engineering from Politecnico di Milano. Further details are available in my [CV](https://albertodel02.github.io/files/Alberto_De_Luca_CV.pdf).
 
 ### Research Interests
 
-My research interests lie in optimal control, machine learning, differentiable optimization and power systems.
+My research interests lie in optimal control, machine learning, differentiable optimization, power system and power electronics.
 
 ### Education
 
-- Visiting student, Tsinghua University, Fall 2026
+- Visiting student, Tsinghua University, 2026
 - M.Sc. in Robotics, Systems and Control, ETH Zurich, 2024 – present
-- B.Sc. in Automation Engineering, Politecnico di Milano, 2024
+- B.Sc. in Automation Engineering, Politecnico di Milano, 2021-2024
 
 ### Experience
 
